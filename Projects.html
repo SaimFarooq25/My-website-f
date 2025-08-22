@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saim Portfolio</title>
+  <style>
+    body{
+      background-color: rgb(0, 0, 33);
+    }
+  ul a:hover {
+    color: rgb(0, 0, 400 );
+    font-size: 1.5rem;
+  }
+
+  header {
+    background-color: rgb(18, 18, 62);
+    font-family: Segoe UI, sans-serif;
+    font-size: 18px;
+
+  }
+
+  header a {
+    text-decoration: none;
+    color: whitesmoke;
+  }
+
+  h3:hover {
+    color:yellow ;
+  }
+
+  li {
+    list-style: none;
+    margin: 20px;
+  }
+
+  .logo {
+    color: whitesmoke;
+    font-size: 40px;
+    animation: fadeIn 1s ease-in 2s;
+    font-family: Segoe UI, sans-serif;
+  }
+  .logo:hover {
+    color: rgb(0, 0, 500);
+    font-size: 3rem;
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: space-between;
+    animation: slideintop 3s ease;
+   }
+  @keyframes slideintop {
+    from {
+      opacity: 1;
+      transform: translateY(-50px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0px);
+    }
+  }
+
+  @keyframes slideindown {
+    from {
+      opacity: 1;
+      transform: translateX(50px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(10px);
+    }
+  }
+    .right ul{
+    display: flex;
+    justify-content: space-between;
+    color: whitesmokes;
+  }
+  #element{
+    color: whitesmoke;
+    margin: 400px;
+    width: 10%;
+    font-size: 40px;
+  }
+  /* ==== Documents (scoped) ==== */
+.docs-section{--docs-b:#e6e6e6;--docs-t:#111827;--docs-m:#6b7280;--docs-ac:#2563eb;--docs-bg:#ffffff;
+  background:var(--docs-bg); color:var(--docs-t); border:1px solid rgba(0,0,0,.06);
+  border-radius:16px; padding:20px; }
+.docs-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.docs-head h2{margin:0;font-size:1.25rem}
+.docs-sub{margin:0;color:var(--docs-m);font-size:.9rem}
+.docs-controls{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 16px}
+.docs-input,.docs-select{padding:10px 12px;border:1px solid rgba(0,0,0,.12);border-radius:10px;min-width:220px}
+.docs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.docs-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:12px;border:1px solid rgba(0,0,0,.08);border-radius:12px;background:#f9fafb}
+.docs-icon{font-size:1.5rem}
+.docs-name{margin:0 0 4px;font-size:1rem}
+.docs-name a{color:inherit;text-decoration:none}
+.docs-name a:hover{color:var(--docs-ac);text-decoration:underline}
+.docs-meta{margin:0;color:#6b7280;font-size:.85rem}
+.docs-actions{display:flex;gap:8px}
+.docs-btn{appearance:none;border:0;border-radius:10px;padding:8px 12px;background:var(--docs-ac);color:#fff;text-decoration:none;font-size:.9rem}
+.docs-secondary{background:#1118270f;color:#111827;border:1px solid rgba(0,0,0,.12)}
+.docs-empty{margin:8px 0 0;color:#ef4444}
+
+@media (max-width: 720px){
+  .docs-grid{grid-template-columns:1fr}
+  .docs-card{grid-template-columns:1fr}
+  .docs-actions{justify-content:flex-start}
+}
+  </style>
+</head>
+<body>
+<header>
+    <nav>
+      <div class="logo">Saim's Portfolio</div>
+      <div class="right">
+          <ul>
+            <li><a href="SAIM Portfolio website.html">HOME</a></li>
+            <li><a href="About us.html">ABOUT US</a></li>
+            <li><a href="Projects.html">PROJECTS</a></li>
+            <li><a href="New arrivals.html">NEW ARRIVALS</a></li>
+            <li><a href="contact.html">CONTACT ME</a></li>
+          </ul>
+      </div>
+    </nav>
+  </header>
+  <span id="element"></span>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['<i>Welcome To My Projects</i>'],
+      typeSpeed: 50,
+    });
+  </script>
+
+<section id="documents" class="docs-section" aria-labelledby="docs-title">
+  <div class="docs-head">
+    <h2 id="docs-title">Documents</h2>
+    <p class="docs-sub">Search, filter & download project files</p>
+  </div>
+
+  <div class="docs-controls">
+    <input type="search" id="docsSearch" class="docs-input" placeholder="Search documents..." aria-label="Search documents">
+    <select id="docsFilter" class="docs-select" aria-label="Filter by type">
+      <option value="all">All types</option>
+      <option value="pdf">PDF</option>
+      <option value="docx">DOCX</option>
+      <option value="pptx">PPTX</option>
+      <option value="xlsx">XLSX</option>
+      <option value="zip">ZIP</option>
+    </select>
+  </div>
+
+  <ul class="docs-grid" id="docsList">
+    <!-- Item 1 -->
+    <li class="docs-card" data-type="pdf" data-title="Syllabus 2025">
+      <div class="docs-icon">📄</div>
+      <div class="docs-body">
+        <h3 class="docs-name">
+          <a href="assets/docs/syllabus-2025.pdf" target="_blank" rel="noopener">Syllabus 2025 (PDF)</a>
+        </h3>
+        <p class="docs-meta">Updated: 12 Aug 2025 • Size: 1.2 MB</p>
+      </div>
+      <div class="docs-actions">
+        <a class="docs-btn" href="assets/docs/syllabus-2025.pdf" target="_blank" rel="noopener">View</a>
+        <a class="docs-btn docs-secondary" href="assets/docs/syllabus-2025.pdf" download>Download</a>
+      </div>
+    </li>
+
+    <!-- Item 2 -->
+    <li class="docs-card" data-type="docx" data-title="Admission Form">
+      <div class="docs-icon">📝</div>
+      <div class="docs-body">
+        <h3 class="docs-name">
+          <a href="assets/docs/admission-form.docx">Admission Form (DOCX)</a>
+        </h3>
+        <p class="docs-meta">Updated: 05 Aug 2025 • Size: 210 KB</p>
+      </div>
+      <div class="docs-actions">
+        <a class="docs-btn docs-secondary" href="assets/docs/admission-form.docx" download>Download</a>
+      </div>
+    </li>
+
+    <!-- Item 3 -->
+    <li class="docs-card" data-type="pptx" data-title="Orientation Slides">
+      <div class="docs-icon">📊</div>
+      <div class="docs-body">
+        <h3 class="docs-name">
+          <a href="assets/docs/orientation.pptx">Orientation Slides (PPTX)</a>
+        </h3>
+        <p class="docs-meta">Updated: 01 Aug 2025 • Size: 3.4 MB</p>
+      </div>
+      <div class="docs-actions">
+        <a class="docs-btn docs-secondary" href="assets/docs/orientation.pptx" download>Download</a>
+      </div>
+    </li>
+
+    <!-- Item 4 -->
+    <li class="docs-card" data-type="zip" data-title="Lab Resources Pack">
+      <div class="docs-icon">🗂️</div>
+      <div class="docs-body">
+        <h3 class="docs-name">
+          <a href="assets/docs/lab-resources.zip">Lab Resources Pack (ZIP)</a>
+        </h3>
+        <p class="docs-meta">Updated: 28 Jul 2025 • Size: 18.7 MB</p>
+      </div>
+      <div class="docs-actions">
+        <a class="docs-btn docs-secondary" href="assets/docs/lab-resources.zip" download>Download</a>
+      </div>
+    </li>
+  </ul>
+
+  <p id="docsEmpty" class="docs-empty" hidden>No documents match your search.</p>
+</section>
+<script>
+(function(){
+  const q = document.getElementById('docsSearch');
+  const f = document.getElementById('docsFilter');
+  const list = document.getElementById('docsList');
+  const empty = document.getElementById('docsEmpty');
+
+  function normalize(s){ return (s||'').toLowerCase().trim(); }
+
+  function apply(){
+    const query = normalize(q && q.value);
+    const type = f ? f.value : 'all';
+    let visible = 0;
+
+    list.querySelectorAll('.docs-card').forEach(li=>{
+      const t = li.getAttribute('data-type') || '';
+      const title = normalize(li.getAttribute('data-title'));
+      const hitType = (type === 'all') || (t === type);
+      const hitQuery = !query || title.includes(query);
+      const show = hitType && hitQuery;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    if(empty) empty.hidden = visible !== 0;
+  }
+
+  if(q) q.addEventListener('input', apply);
+  if(f) f.addEventListener('change', apply);
+  apply();
+})();
+</script>
+</body>
+</html>
+  
